@@ -6,21 +6,25 @@ Thank you for your interest in contributing! We welcome contributions that impro
 
 ### Prerequisites
 
-- **Go 1.22+**
+- **Go**, at least the version in `go.mod`
 - **Git**
-- **golangci-lint** (optional, for comprehensive linting)
+- **bash**, to run `scripts/validate.sh` (it fetches the pinned golangci-lint itself)
 
 ### Development Setup
 
-1. **Fork and clone the repository**:
+1. **Fork and clone the repository** (with the GitHub CLI):
    ```bash
-   git clone https://github.com/YOUR_USERNAME/dig.git
-   cd dig
+   gh repo fork bold-minds/dig --clone
    ```
 
 2. **Run tests**:
    ```bash
    go test -race ./...
+   ```
+
+3. **Run every check CI runs that works on one machine**:
+   ```bash
+   ./scripts/validate.sh
    ```
 
 ## What We're Looking For
@@ -64,9 +68,8 @@ For significant changes, please create an issue to discuss:
 
 3. **Validate your changes**:
    ```bash
-   go fmt ./...
-   go vet ./...
-   go test -race ./...
+   gofmt -w .
+   ./scripts/validate.sh
    ```
 
 4. **Commit your changes**:

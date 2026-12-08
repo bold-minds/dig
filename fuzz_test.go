@@ -53,12 +53,12 @@ func FuzzWalk(f *testing.F) {
 		},
 		// 3: map[any]any with whitelisted key types
 		map[any]any{
-			"k":           "string-key",
-			int(1):        "int-key",
-			int64(2):      "int64-key",
-			float64(1.5):  "float-key",
-			true:          "bool-key",
-			uint32(7):     "uint32-key",
+			"k":          "string-key",
+			int(1):       "int-key",
+			int64(2):     "int64-key",
+			float64(1.5): "float-key",
+			true:         "bool-key",
+			uint32(7):    "uint32-key",
 		},
 		// 4: nil — should never panic regardless of path
 		nil,

@@ -1,7 +1,7 @@
 # dig
 
 [![tests](https://github.com/bold-minds/dig/actions/workflows/test.yaml/badge.svg?branch=main)](https://github.com/bold-minds/dig/actions/workflows/test.yaml)
-[![Coverage](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/bold-admin/c2a8724a8f078f1d3b7c20a3489bf84d/raw/coverage.json)](https://github.com/bold-minds/dig/actions/workflows/test.yaml)
+[![Coverage](https://img.shields.io/endpoint?url=https://gist.githubusercontent.com/clairevnext/b7c7229cdcdfd017b45cfdb99de88250/raw/coverage.json)](https://github.com/bold-minds/dig/actions/workflows/test.yaml)
 [![Go Reference](https://pkg.go.dev/badge/github.com/bold-minds/dig.svg)](https://pkg.go.dev/github.com/bold-minds/dig)
 [![License: MIT](https://img.shields.io/github/license/bold-minds/dig)](LICENSE)
 

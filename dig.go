@@ -1,4 +1,6 @@
-// Package dig provides safe nested data navigation for Go.
+// Package dig provides nested data navigation for Go, in one line: it
+// reads a value out of decoded JSON or YAML without a chain of type
+// assertions.
 //
 // It replaces chains of .(map[string]any) type assertions with a single
 // function call. Every operation is nil-safe, never panics, and never

@@ -17,7 +17,7 @@ Only the **latest released minor version** receives security patches.
 
 Report through GitHub's **[private vulnerability reporting](https://github.com/bold-minds/dig/security/advisories/new)** (the repository's Security tab, then "Report a vulnerability"). Only you and the maintainers can see the report.
 
-If you cannot use GitHub, email **security@bold-minds.com**. These are the only two channels.
+If you cannot use GitHub, email **admin@boldminds.tech**. These are the only two channels.
 
 ### 2. What to Include
 
